@@ -1,0 +1,14 @@
+# Python/uv
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+
+# macOS
+.DS_Store
+
+# uv lock file（必要に応じて追跡）
+# uv.lock

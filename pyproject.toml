@@ -1,0 +1,13 @@
+[project]
+name = "nef-to-jpg"
+version = "0.1.0"
+description = "Batch convert Nikon NEF (RAW) files to JPEG."
+readme = "README.md"
+requires-python = ">=3.9,<3.14"
+dependencies = [
+    "rawpy",
+    "imageio",
+]
+
+[tool.uv]
+package = true
